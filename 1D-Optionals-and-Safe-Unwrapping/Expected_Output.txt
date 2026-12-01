@@ -1,0 +1,19 @@
+1. LOOK UP MARKS
+Student 103 scored 92 marks.
+No marks record found for student 999.
+
+2. IF LET
+Marks found using if let: 74
+
+3. GUARD LET
+guard let: student 101 has 86 marks.
+guard let: cannot show result; student ID 500 was not found.
+
+4. OPTIONAL CHAINING
+Aarav's city: Mathura
+Riya's city: Not provided
+
+5. NIL-COALESCING
+Phone number not added
+Name field is empty. Please enter your name.
+Name entered: Sundram
