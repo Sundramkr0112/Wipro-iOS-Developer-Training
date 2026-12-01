@@ -1,0 +1,30 @@
+STRUCT COPY
+Original course: Swift Foundations
+Copied course: Advanced Swift
+
+CLASS COPY
+Original manager course: Advanced iOS Development
+Copied manager course: Advanced iOS Development
+Both manager variables refer to the same object: true
+
+WEAK REFERENCE DEMO
+Teacher's classroom: Room A
+Classroom's teacher: Asha
+Teacher Asha released
+Classroom Room A released
+
+RETAIN CYCLE DEMO
+Strong-cycle object is still retained by its closure.
+
+WEAK CAPTURE FIX
+Report for Safe Closures
+CourseReport for Safe Closures released
+The weak-capture object can now be released.
+
+MEMORY NOTES
+Struct values have value semantics: assigning one creates an independent value.
+Class instances have reference semantics: assigning a class variable copies its reference.
+ARC tracks strong references to class instances and releases an instance when its strong reference count reaches zero.
+Value types are not guaranteed to live on the stack; storage depends on compiler and runtime implementation.
+
+Note: deinit message order can vary. The strong-cycle object's deinit message is intentionally absent.
