@@ -1,0 +1,29 @@
+1. ARRAY
+Starting courses: ["Swift", "Python", "Java", "iOS Development"]
+After adding a course: ["Swift", "Python", "Java", "iOS Development", "Data Structures"]
+After removing Java: ["Swift", "Python", "iOS Development", "Data Structures"]
+Sorted courses: ["Data Structures", "Python", "Swift", "iOS Development"]
+Courses starting with S: ["Swift"]
+Search for Swift: found
+
+2. SET
+All submitted IDs: [101, 102, 103, 102, 104, 101, 105, 103]
+Unique student IDs: [101, 102, 103, 104, 105]
+Unique student count: 5
+
+3. DICTIONARY
+Topper: ID 103, marks 92
+Students scoring below 70:
+ID 104: 58
+ID 105: 67
+No marks found for ID 999
+
+4. ENUM
+Low priority - do it when there is time
+Medium priority - plan this task
+High priority - complete it soon
+Urgent - handle this first
+
+5. ENUM WITH ASSOCIATED VALUES
+Request completed: Student list loaded
+Request failed: Server is not responding
