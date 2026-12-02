@@ -1,44 +1,70 @@
-﻿# Lab 10B: XCUITest UI Automation
+# Lab 10B: XCUITest UI Automation
 
 ## Objective
-Automate the student registration journey and verify visible application behaviour.
+Automate the student registration journey and verify visible application results.
 
-## Application files
-- `Sources/Lab10BApp.swift`: SwiftUI application entry point.
-- `Sources/RegistrationView.swift`: Registration form, validation, and success state.
-- `UITests/RegistrationUITests.swift`: Automated UI tests.
+## Application
+The sample SwiftUI application contains:
+- Student name field
+- Email field
+- Register button
+- Successful registration message
+- Input validation messages
 
-## Requirements covered
-1. Enter valid form data and verify the success message.
-2. Use accessibility identifiers to locate form controls.
-3. Verify invalid email validation.
-4. Verify empty-name validation.
-5. Use `waitForExistence(timeout:)` instead of fixed delays.
+## Accessibility Identifiers
 
-## Run in Xcode
-1. Open Xcode on a Mac and create a new iOS App project named `Lab10B`.
-2. Select SwiftUI for the interface and Swift for the language.
-3. Add `Lab10BApp.swift` and `RegistrationView.swift` to the application target.
-4. If the project already has an `@main` app file, keep only one app entry point.
-5. Add a **UI Testing Bundle** target from File > New > Target.
-6. Add `RegistrationUITests.swift` to the UI test target.
-7. Select an iPhone simulator and run the UI test target with Product > Test (Command+U).
+| Element | Identifier |
+|---|---|
+| Name field | registration.name |
+| Email field | registration.email |
+| Register button | register.submit |
+| Success message | registration.success |
+| Error message | registration.error |
 
-## Expected results
-- Valid name and email: registration success message appears.
-- Invalid email: email validation message appears.
-- Empty name: name validation message appears.
+## UI Test Cases
 
-## Unit test vs UI test
-A unit test checks a small part of the code independently, such as a function or validation rule.
+1. testRegistrationSuccessfullySubmitsForm
+   - Launches the app.
+   - Enters a valid name and email.
+   - Taps Register.
+   - Verifies the success message.
 
-A UI test launches the application and interacts with visible controls like a real user. It checks whether the complete user journey works.
+2. testRegistrationShowsErrorForEmptyName
+   - Leaves the name empty.
+   - Enters a valid email.
+   - Taps Register.
+   - Verifies the name validation error.
 
-## Evidence
-After running tests in Xcode:
-1. Open the Test navigator.
-2. Confirm all three UI tests pass.
-3. Capture a screenshot showing the passing tests.
-4. Save the genuine screenshot as `Documentation/XCTest_Passing_Results.png`.
+3. testRegistrationShowsErrorForInvalidEmail
+   - Enters a name and invalid email.
+   - Taps Register.
+   - Verifies the email validation error.
 
-No test screenshot is included because successful execution must be verified in Xcode.
+## Unit Testing vs UI Testing
+
+| Unit Testing | UI Testing |
+|---|---|
+| Tests individual functions or components | Tests complete user interactions |
+| Usually runs quickly | Usually takes longer |
+| Tests logic and calculations | Tests screens, buttons and navigation |
+| Often uses isolated test data | Interacts with the running application |
+
+## Execution in Xcode
+
+1. Open the iOS project in Xcode on macOS.
+2. Add the files in the App folder to the application target.
+3. Ensure Lab10BApp.swift is the only @main entry point for this sample app.
+4. Create an iOS UI Testing Bundle target.
+5. Add RegistrationUITests.swift to that UI test target.
+6. Set the UI test target's Target Application to the app.
+7. Select an iPhone simulator.
+8. Press Command + U to run the tests.
+
+## Expected Result
+
+All three UI tests should pass:
+- Valid registration displays a success message.
+- Empty name displays a validation error.
+- Invalid email displays a validation error.
+
+The tests use waitForExistence rather than fixed sleep delays.
