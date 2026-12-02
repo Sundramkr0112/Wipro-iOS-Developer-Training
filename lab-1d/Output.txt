@@ -1,0 +1,16 @@
+# Lab 1D Output Record
+
+Covered:
+1. Optional student marks lookup.
+2. if let binding.
+3. guard let binding.
+4. Optional chaining.
+5. Nil-coalescing.
+6. Missing dictionary key.
+7. Empty name validation.
+8. Safe handling of empty collections.
+9. Profile model with optional address and phone.
+10. No force unwraps used.
+
+Actual execution screenshot:
+Pending execution in a Swift-supported environment.
