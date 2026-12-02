@@ -1,0 +1,22 @@
+﻿Lab 7A - Validation Test Report
+
+1. Empty form:
+Expected: Please fill in all required fields.
+
+2. Name entered, email empty:
+Expected: Please fill in all required fields.
+
+3. Invalid email:
+Expected: Please enter a valid email address.
+
+4. All fields valid:
+Expected: Profile Submitted alert.
+
+5. Keyboard dismissal:
+Expected: Tapping outside a field hides the keyboard.
+
+6. Accessibility:
+Expected: Name, Email, and Course fields have accessibility labels.
+
+7. Layout:
+Expected: Form uses Auto Layout and remains within safe-area boundaries.
