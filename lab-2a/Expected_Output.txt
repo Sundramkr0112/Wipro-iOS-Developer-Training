@@ -1,0 +1,31 @@
+﻿LAB 2A: FUNCTIONS AND HIGHER-ORDER FUNCTIONS
+
+1. Reusable Functions
+Mean: 85.6
+Maximum: 91.0
+Valid email: true
+Invalid email: false
+Display name: Sundram Kumar
+
+2. Higher-Order Functions
+Expense count: 4
+Expense amounts: [250.0, 120.0, 180.0, 300.0]
+Total using filter, map and reduce: 850.0
+Total using loop: 850.0
+
+3. Spending by Category
+Books: 300.0
+Food: 430.0
+Travel: 120.0
+
+4. Students Sorted by Marks and Name
+Priya: 96.0
+Aman: 92.0
+Neha: 92.0
+Karan: 85.0
+Ravi: 85.0
+
+5. Test Table
+10 tests should pass.
+
+Program completed.
