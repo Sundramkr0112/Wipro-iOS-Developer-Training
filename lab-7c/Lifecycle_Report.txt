@@ -1,0 +1,23 @@
+﻿Lab 7C Lifecycle Observation Report
+
+Initial screen:
+- viewDidLoad: one-time view setup
+- viewWillAppear: refresh before display
+- viewDidAppear: screen becomes visible
+
+When leaving:
+- viewWillDisappear: screen is about to disappear
+- viewDidDisappear: screen has disappeared
+
+When returning:
+- viewWillAppear: refresh screen data
+- viewDidAppear: screen is visible again
+
+Control testing:
+- Text field updates student name.
+- Switch updates notification state.
+- Segmented control updates course level.
+- Slider updates progress percentage.
+- Date picker updates completion date.
+
+The summary panel reflects the latest control values.
