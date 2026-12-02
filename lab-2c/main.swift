@@ -127,8 +127,10 @@ func runChecks() {
     print("\n6. StackReadable Protocol")
     check(intStack.count == 2, "Stack conforms to StackReadable")
 
-    print("\nTests passed: \(passed)/8")
+    print("\nTests passed: \(passed)/10")
 }
 
 runChecks()
 print("\nProgram completed.")
+
+

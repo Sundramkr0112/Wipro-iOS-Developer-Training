@@ -13,7 +13,7 @@ Learn protocol conformance, extensions, generic types, and constrained generic f
 6. Stack conforms to StackReadable and works with both Int and String.
 
 ## Tests
-The program includes eight assertions covering string extensions, integer and string stacks, and protocol conformance.
+The program includes ten assertions covering string extensions, integer and string stacks, and protocol conformance.
 
 ## Important Concepts
 
@@ -25,3 +25,4 @@ The program includes eight assertions covering string extensions, integer and st
 
 ## Platform
 Swift
+
