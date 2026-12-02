@@ -1,0 +1,26 @@
+﻿Milestone 2 - Expected Output
+
+Initial:
+Tap Load Dashboard
+
+Loading:
+Loading tasks and profile...
+
+Success:
+Welcome, Training Student
+
+Tasks:
+1. Complete Swift basics
+2. Practice UIKit
+3. Study concurrency
+
+Cancellation:
+Loading cancelled.
+
+Error:
+Error: Unable to load dashboard data.
+
+Timing:
+Task source delay: approximately 2 seconds.
+Profile source delay: approximately 1.5 seconds.
+Concurrent combined delay: approximately 2 seconds, not 3.5 seconds.
