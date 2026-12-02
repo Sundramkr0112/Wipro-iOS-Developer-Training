@@ -1,0 +1,13 @@
+# Lab 1C Output Record
+
+The expected output is documented in README.md.
+
+Operations demonstrated:
+1. Array: add, remove, sort, filter and search.
+2. Set: remove duplicate IDs and count unique IDs.
+3. Dictionary: find topper and students below a marks threshold.
+4. Enum: display priority labels using switch.
+5. Associated values: represent API success and failure.
+
+Actual execution screenshot:
+Pending execution in a Swift-supported environment.
