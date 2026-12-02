@@ -1,45 +1,53 @@
 ﻿# Lab 5B: async/await and Task
 
 ## Objective
+Demonstrate asynchronous functions, Task creation, loading states, success, empty results, errors, and cancellation.
 
-Write readable asynchronous code and handle success, failure and cancellation.
+## Files
+- `Lab5BViewController.swift`: UIKit interface and asynchronous product fetch.
+- `Expected_Output.txt`: Expected results for each state.
 
-## R1: Async function
+## Requirements covered
 
-ProductService.fetchProducts(mode:) is an async throwing function that simulates a delayed product request.
+1. `fetchProducts(mode:)` is an async function that simulates fetching products.
+2. A `Task` calls the async function and updates the UI.
+3. The screen demonstrates loading, success, empty, and failure states.
+4. The Cancel button cancels the active task.
+5. `Task.checkCancellation()` checks whether cancellation was requested.
+6. The optional retry is performed by tapping Load Products again.
 
-## R2: Task
+## Task vs async function
 
-ProductViewModel.load creates a Task and calls the asynchronous service. The UI state changes after the awaited operation returns.
+Declaring an async function only defines work that can suspend and resume asynchronously. It does not automatically execute that function.
 
-## R3: Four states
+A Task creates an asynchronous unit of work. Inside the Task, we use `await` to call the async function.
 
-The application represents:
-- Loading
-- Success
-- Empty
-- Failure
+Example:
 
-It also displays cancellation separately.
+`func fetchProducts() async { }`
 
-## R4: Cancellation
+This only declares the function.
 
-The Cancel button cancels the stored Task. The service checks cancellation after its simulated delay, and the view model handles CancellationError.
+`Task { await fetchProducts() }`
 
-## R5: Task versus async function
+This creates a task and executes the function.
 
-Declaring an async function only defines work that can suspend.
+## Test cases
 
-Calling it with await executes it from an asynchronous context.
+| Selection | Expected result |
+|---|---|
+| Success | Three products displayed |
+| Empty | No products found |
+| Failure | Unable to fetch products |
+| Cancel | Cancelled by user |
+| Retry | A new request starts |
 
-Creating a Task schedules an asynchronous unit of work. It can be stored and cancelled.
+## Run in Xcode
 
-## Run
+1. Create a new iOS UIKit project.
+2. Add `Lab5BViewController.swift`.
+3. Set `Lab5BViewController` as the initial view controller.
+4. Run using an iOS simulator.
+5. Test all three selections and the Cancel button.
 
-Add AsyncProductsView.swift to a SwiftUI iOS project and use AsyncProductsView as the root view.
-
-Test all four states using the buttons.
-
-## Screenshots
-
-Capture loading, success, empty and failure states from the iOS Simulator.
+Note: The data is simulated locally for this concurrency exercise. This is not a real network request. Build and test with Xcode on macOS.

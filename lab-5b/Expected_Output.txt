@@ -1,0 +1,25 @@
+﻿Expected Output
+
+Initial:
+Choose a result and tap Load
+
+Success:
+Loading products...
+Success:
+Swift Programming
+iOS Development
+Mobile App Design
+
+Empty:
+Loading products...
+Empty: No products found.
+
+Failure:
+Loading products...
+Failure: Unable to fetch products.
+
+Cancellation:
+Loading products...
+Cancelled by user.
+
+Each simulated request waits approximately three seconds.
