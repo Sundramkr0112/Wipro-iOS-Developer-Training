@@ -1,25 +1,45 @@
-﻿# Lab 5A: GCD, Queues and Main-Thread UI
+﻿# Lab 5A: GCD, Queues, and Main-Thread UI
+
+## Objective
+Demonstrate Grand Central Dispatch (GCD), background work, delayed execution, and safe UIKit updates.
 
 ## Files
+- `Lab5AViewController.swift`: UIKit screen with a loading indicator and Start button.
+- `Expected_Output.txt`: Example event log.
 
-- GCDViewController.swift
-- EventLog.md
-- README.md
+## Requirements covered
 
-## Features
+1. A simulated three-second operation runs asynchronously.
+2. `DispatchQueue.global(qos: .userInitiated)` performs background work.
+3. `DispatchQueue.main.async` schedules the UI update on the main queue.
+4. `DispatchQueue.global().asyncAfter` simulates a delayed response.
+5. The activity indicator shows loading, and the button is disabled to prevent duplicate submissions.
+6. `Thread.isMainThread` logging identifies where each operation runs.
 
-- Simulates slow work without blocking the main thread.
-- Uses DispatchQueue.global for background work.
-- Uses DispatchQueue.main for UIKit updates.
-- Uses asyncAfter for a delayed response.
-- Shows a loading indicator.
-- Prevents duplicate submissions.
-- Logs thread information.
+## Why must UI updates run on the main thread?
 
-## Run
+UIKit views are expected to be accessed from the main thread. The main thread handles user interaction and screen rendering. Updating labels, buttons, or activity indicators from a background queue can cause unpredictable behavior, visual glitches, or crashes.
 
-Add the source file to a UIKit iOS project in Xcode and use GCDViewController as the initial view controller.
+## Run in Xcode
 
-## Evidence
+1. Create a new iOS UIKit project in Xcode.
+2. Add `Lab5AViewController.swift` to the project.
+3. Set `Lab5AViewController` as the initial view controller in the app's startup flow.
+4. Run on an iOS simulator.
+5. Open the Xcode debug console to inspect queue logs.
 
-Capture a screenshot of the loading state, completed state and Xcode console output.
+## Duplicate submission protection
+
+The button is disabled while the operation is running. The activity indicator is also checked before starting another operation.
+
+## Testing notes
+
+Tap Start Operation:
+- The label changes to Loading.
+- The spinner starts.
+- The button becomes disabled.
+- After approximately three seconds, the success message appears.
+- The spinner stops and the button becomes enabled again.
+- The console identifies background and main-thread execution.
+
+Note: This source is intended for an iOS UIKit project. It must be built and tested with Xcode on macOS.

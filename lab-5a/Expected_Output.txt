@@ -1,0 +1,13 @@
+﻿Expected event log (exact order may vary slightly):
+
+[MAIN THREAD] viewDidLoad: UI created
+[MAIN THREAD] Button tapped; operation started
+[BACKGROUND THREAD] Background operation completed
+[MAIN THREAD] UI updated on the main queue
+
+Expected UI behavior:
+1. Initial text: Press Start to load data
+2. After tapping: Loading...
+3. Spinner appears and button is disabled.
+4. After approximately three seconds: Data loaded successfully
+5. Spinner disappears and button is enabled again.
