@@ -1,0 +1,14 @@
+# Lab 1E Output Record
+
+Covered:
+1. Course struct and CourseManager class.
+2. Struct copy and independent modification.
+3. Class reference sharing.
+4. Teacher and Classroom relationship using weak.
+5. Strong closure capture cycle.
+6. Breaking a strong reference cycle.
+7. Weak closure capture using [weak self].
+8. ARC and deinit demonstrations.
+
+Actual execution screenshot:
+Pending execution in a Swift-supported environment.
